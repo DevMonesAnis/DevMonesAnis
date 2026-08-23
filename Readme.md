@@ -30,7 +30,7 @@ I enjoy transforming creative ideas and designs into **clean, scalable, and main
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
 </p>
 
-### ⚙️ Backend & Tools
+### ⚙️ Tools
 
 <p>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
